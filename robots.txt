@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /upload
+Sitemap: https://luxtimeltd.co.uk/sitemap.xml
